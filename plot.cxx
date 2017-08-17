@@ -164,6 +164,8 @@ int main(int argc, char * argv[]){
 
     }
 
+    delete gas;
+    
     /* plotting drift velocity */
     if(strcmp(opt, "dv") == 0){
       TCanvas* c1 = new TCanvas("c1", "drift velocity",21,28,500,527);    
@@ -181,6 +183,7 @@ int main(int argc, char * argv[]){
       g -> GetXaxis()->SetTitle("Electric field (V/cm)");
       g -> GetXaxis()->SetTitleOffset(1.3);
       g -> GetYaxis()->SetTitleOffset(1.3);
+
     }
 
     /* plotting transverse diffusion */
