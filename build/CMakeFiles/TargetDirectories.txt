@@ -1,0 +1,4 @@
+/home/maiko/maiko/sim/gascal/build/CMakeFiles/rebuild_cache.dir
+/home/maiko/maiko/sim/gascal/build/CMakeFiles/mag.dir
+/home/maiko/maiko/sim/gascal/build/CMakeFiles/edit_cache.dir
+/home/maiko/maiko/sim/gascal/build/CMakeFiles/plot.dir
