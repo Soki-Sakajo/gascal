@@ -195,9 +195,9 @@ int main(int argc, char *argv[]){
     ef[i]= efields[i];
 
     // adjust the scale
-    driftv[i]=driftv[i]*1000.;
-    diff_tra[i]=diff_tra[i]*10000;
-    diff_long[i]=diff_long[i]*10000;
+    driftv[i]=driftv[i]*1000.0;  // conver to cm/us
+    diff_tra[i]=diff_tra[i];     // unit: cm^0.5
+    diff_long[i]=diff_long[i];   // unit: cm^0.5
 
     if(town_a[i]<0) town_a[i]=0;
     if(attach[i]<0) attach[i]=0;
