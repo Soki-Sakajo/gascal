@@ -156,8 +156,8 @@ int main(int argc, char * argv[]){
 
       ef[i]= efields[i];
       driftv[i]=driftv[i]*1000;
-      diff_t[i]=diff_t[i]*10000;
-      diff_l[i]=diff_l[i]*10000;
+      diff_t[i]=diff_t[i];
+      diff_l[i]=diff_l[i];
       
       if(town_a[i]<0) town_a[i]=0;
       if(attach[i]<0) attach[i]=0;
