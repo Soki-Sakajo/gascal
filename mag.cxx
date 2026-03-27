@@ -23,7 +23,7 @@ int main(int argc, char *argv[]){
   // Magboltz configuration
   const int nFields = 40;
   const double emin = 50.;
-  const double emax = 1000.;
+  const double emax = 250.;
   const double temperature = 293.15;  
   const bool useLog = false;
   const int ncoll = 10;
@@ -86,19 +86,19 @@ int main(int argc, char *argv[]){
 
   /* 3 gas mix */
   if(argc == 8){
-  sprintf(gasfile, "gasfile/%s_%s-%s_%s-%s_%s_%s.gas", 
+  sprintf(gasfile, "gasfile/%s_%s_%s_%s-%s_%s_%s.gas", 
 	  argv[1], argv[2], argv[3], argv[4], argv[5], argv[6], argv[7]);
 
-  sprintf(datfile, "dat/%s_%s-%s_%s-%s_%s_%s.dat",     
+  sprintf(datfile, "dat/%s_%s_%s_%s-%s_%s_%s.dat",     
 	  argv[1], argv[2], argv[3], argv[4], argv[5], argv[6], argv[7]);
   }
 
   /* 2 gas mix */
   if(argc == 6){
-  sprintf(gasfile, "gasfile/%s_%s-%s_%s_%s.gas", 
+  sprintf(gasfile, "gasfile/%s_%s_%s_%s_%s.gas", 
 	  argv[1], argv[2], argv[3], argv[4], argv[5]);
 
-  sprintf(datfile, "dat/%s_%s-%s_%s%s.dat",     
+  sprintf(datfile, "dat/%s_%s_%s_%s_%s.dat",     
 	  argv[1], argv[2], argv[3], argv[4], argv[5]);
   }
 
